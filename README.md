@@ -8,8 +8,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/xylab-wordmark-dark.svg">
-    <img src="./assets/xylab-wordmark-light.svg" width="220" alt="XYLab">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/xylab-wordmark-ribbon-dark.svg">
+    <img src="./assets/xylab-wordmark-ribbon-light.svg" width="240" alt="XYLab">
   </picture>
 </p>
 

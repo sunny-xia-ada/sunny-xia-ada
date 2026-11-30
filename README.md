@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/xylab-landing-banner.svg" width="100%" alt="XYLab — AI · Emotion · Aesthetic">
+  <img src="./assets/xylab-landing-banner.svg" width="100%" alt="XYLab — Consumer AI &amp; Retail Decision Tools">
 </p>
 
 <div align="center">
@@ -8,258 +8,178 @@
 
 # XYLab
 
-### AI · Emotion · Aesthetic
+### Consumer AI & Retail Decision Tools
 
-A personal creative AI studio exploring  
-AI tools with **warmth, emotion, and aesthetic beauty**
+Independent practice · Est. by Yidan Xia · Seattle, WA
 
-![AI Creative Lab](https://img.shields.io/badge/AI-Creative%20Lab-c4b0f0?style=for-the-badge&labelColor=0a0a0c)
-![Generative Interface](https://img.shields.io/badge/Interface-Generative-b7bac2?style=for-the-badge&labelColor=0a0a0c)
-![Emotion Driven Design](https://img.shields.io/badge/Design-Emotion--Driven-c4b0f0?style=for-the-badge&labelColor=0a0a0c)
-![Status Experimental](https://img.shields.io/badge/Status-Experimental-b7bac2?style=for-the-badge&labelColor=0a0a0c)
+<img src="https://img.shields.io/badge/Applied%20AI-c4b0f0?style=for-the-badge&labelColor=0a0a0c" alt="Applied AI"> <img src="https://img.shields.io/badge/Customer%20Marketing-b7bac2?style=for-the-badge&labelColor=0a0a0c" alt="Customer Marketing"> <img src="https://img.shields.io/badge/Causal%20Inference-c4b0f0?style=for-the-badge&labelColor=0a0a0c" alt="Causal Inference"> <img src="https://img.shields.io/badge/Content%20Systems-b7bac2?style=for-the-badge&labelColor=0a0a0c" alt="Content Systems">
+
+[Website](https://sunny-xia-ada.github.io/personal-website/xylab/) &nbsp;·&nbsp; [Project Demos](https://xylab-project-demos.loopyjjj.chatgpt.site/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yidanxia)
 
 </div>
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-<div align="center">
+XYLab's flagship project, **Ada Causal Lab**, lets you trace how merchandising and marketing decisions affect demand, inventory and profit. Explore its interactive 36-node network with simulated data. The lab also builds consumer AI tools for outfit planning and local event discovery.
 
-**Building AI tools that feel alive**
-
-</div>
+**[Open Ada Causal Lab · interactive causal network ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/experience/network/)**
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-<sub>01 · STUDIO PHILOSOPHY</sub>
+<sub>01 · ABOUT XYLAB</sub>
 
-## Studio Philosophy
+## Designed and directed, end to end.
 
-Most AI tools focus on **capability and efficiency**.
+XYLab is where research, product thinking, and real systems meet — not demos for their own sake, but working AI products people can actually use.
 
-XYLab explores something different.
+Yidan Xia is the founder of XYLab and an independent AI developer. In her day job she works in customer strategy and data science in e-commerce, applying AI to customer marketing — customer modeling, causal analysis, experimentation, and marketing effectiveness.
 
-Technology should be powerful —  
-but the tools we interact with every day should also feel:
+XYLab started with personal prototypes and now serves a growing base of clients in China, working with partners there. It is her independent practice, where she designs and directs AI systems end to end: product design, agent workflows, content pipelines, and validation. Each project starts from a real human problem — how a team makes a decision, how a dancer finds partners, how a busy person stays on top of everyday life — and is built into a system that can run, be checked, and be improved.
 
-• warm  
-• expressive  
-• beautiful  
+That combination matters: industry experience in measurement and customer strategy on one side, and hands-on building of multi-agent products on the other.
 
-The core idea behind XYLab:
+| At a glance | |
+|---|---|
+| **Lab** | XYLab |
+| **Founder** | Yidan Xia |
+| **Location** | Seattle, WA |
+| **Day role** | E-Commerce — Customer Strategy |
+| **Domain** | Customer Marketing & AI |
 
-```
-Emotion → AI → Interface
-```
-
-Interfaces should adapt not only to what you do  
-but also to **how you feel**.
-
-Less like software.  
-More like a **living digital space**.
+<p align="center"><img src="./assets/xylab-how-it-works.svg" width="100%" alt="How XYLab works: Frame the decision (problem first) → Build the system (agents + product) → Validate the output (checks + evidence)"></p>
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-<sub>02 · THE UNIVERSE</sub>
+<sub>02 · FOCUS</sub>
 
-## The XYLab Universe
-
-```
-                            XYLab   
-                   AI · Emotion · Aesthetic
-
-
-                            Sunny
-                             │
-                             │
-                      Personal AI Space
-                             │
-               ┌─────────────┴─────────────┐
-               │                           │
-               ▼                           ▼
-
-          Interface Space              Agent Space
-      Emotion-driven UI             AI Capabilities
-
-
-    Dance Mode                   Smart Layout Agent
-    energetic creation
-
-    Core Mode                    Travel Agent
-    deep focus
-
-    Play Mode                    Video Agent
-    playful exploration
-```
-
-XYLab is not just a collection of tools.
-
-It is a **creative AI studio** where ideas evolve into  
-small, living systems.
+<p align="center"><img src="./assets/xylab-focus.svg" width="100%" alt="Focus Areas: Applied AI &amp; Agent Systems · Customer Marketing &amp; Measurement · Causal Inference &amp; Experimentation · AI Content Production · Multi-Agent Workflows"></p>
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-<sub>03 · SYSTEM</sub>
+<sub>03 · SELECTED WORK · CES 2027</sub>
 
-## System Architecture
+## Projects
 
-<p align="center">
-  <img src="./assets/xylab-architecture.svg" width="820" alt="XYLab System Architecture">
-</p>
+XYLab's project line-up for CES 2027. The lab started with personal prototypes and now serves a growing base of clients in China, working with partners there — and each project's status is labelled as it stands: live systems, research prototypes, and builds still being verified are not the same thing.
 
-The XYLab system is structured as a layered creative stack:
+**[Project Demos — public interactive demos using simulated data or fictional material ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/)**
 
-```
-User
- ↓
-Emotion Signal
- ↓
-Emotion Engine
- ↓
-Generative Interface Engine
- ↓
-Personal AI Space
- ↓
-AI Agents
-```
+### 01 · Ada Causal Lab
 
-Traditional software:
+<img src="https://img.shields.io/badge/-Research%20Prototype-b7bac2?style=flat-square&labelColor=0a0a0c" alt="Research Prototype">
 
-```
-Function → Interface
-```
+When a retailer increases a discount, can more orders still mean less profit? XYLab's flagship research prototype connects merchandising, supply chain, branding and marketing in a 36-node causal network. Select a node or a link, change a policy, and compare demand, returns, inventory and contribution profit against a baseline. The known synthetic mechanism and the graph suggested by the data can be explored separately. All outcomes in this public lab are simulated.
 
-XYLab explores:
+> **Assortment case study:** A shopper needs comfortable walking shoes. Compare three strategies: keep the current assortment, improve the product information, or change which shoes are offered.
 
-```
-Emotion → AI → Interface
-```
+<sub>36-node causal network · Retail strategy · Scenario simulation</sub>
 
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
+[Explore the causal network ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/experience/network/) &nbsp;·&nbsp; [Assortment case study ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/experience/causal/)
 
-<sub>04 · ECOSYSTEM</sub>
+<br>
 
-## XYLab Agent Ecosystem
+### 02 · Fashion Ecosystem
 
-<p align="center">
-  <img src="./assets/xylab-agent-map.svg" width="900" alt="XYLab Agent Ecosystem">
-</p>
+<img src="https://img.shields.io/badge/-%E2%97%8F%20Live%20%C2%B7%20Personal%20System-c4b0f0?style=flat-square&labelColor=0a0a0c" alt="● Live · Personal System">
 
-XYLab is growing into a **personal AI ecosystem**.
+Starts from one everyday question — “What do I wear to this event?” — and connects the whole chain: discovering Seattle events, finding outfit inspiration, a digital closet that plans what to wear, post-wear reviews that feed the next recommendation, and reselling pieces that no longer get worn, with live listings managed across Depop, eBay, Poshmark and Mercari. A working example of XYLab's consumer-technology direction, in daily personal use; public demos use anonymised samples, and the code is public on GitHub.
 
-Each agent plays a role inside a larger creative system.
+<sub>Event discovery · Digital closet · Wear review · Resale agent · Multi-agent</sub>
 
-| Agent | Purpose |
-|------|------|
-| Smart Layout Agent | AI-powered layout and publishing system |
-| Travel Agent | trip discovery, planning, and itinerary design |
-| Video Agent | creative short video generation and editing |
-| Resale Agent | analyze demand and optimize resale decisions |
+[Public code on GitHub ↗](https://github.com/sunny-xia-ada/grok-bot-workspace) &nbsp;·&nbsp; [Explore the fashion workflow ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/fashion/)
 
-Together they form a **creative AI studio for thinking, creating, and exploring**.
+<br>
 
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
+### 03 · Decision Studio
 
-<sub>05 · INTERFACE</sub>
+<img src="https://img.shields.io/badge/-Prototype%20%C2%B7%20Demo%20in%20Verification-b7bac2?style=flat-square&labelColor=0a0a0c" alt="Prototype · Demo in Verification">
 
-## Emotion Interface
+A simulated e-commerce store you run yourself: choose the assortment, set prices, launch marketing — and watch how those choices move consumer demand, inventory and profit. Decision Studio lets you try a retail strategy. Ada Causal Lab lets you inspect the assumptions behind its simulated effects. A public interactive demo is now available below — it runs on simulated results — while the data link between the two is still being validated.
 
-Instead of rigid UI modes like **Light Mode** or **Dark Mode**,  
-XYLab experiments with emotional spaces.
+<sub>Simulation · Pricing & assortment · Consumer choice · Inventory & profit</sub>
 
-| Theme | Energy | Experience |
-|------|------|------|
-| Dance Mode | Energetic | expressive layouts and bold visuals |
-| Core Mode | Focused | minimal structure and clarity |
-| Play Mode | Playful | creative exploration |
+[Public demo — simulated results ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/decision/)
 
-Interfaces adapt to your **energy and mood**.
+<br>
 
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
+### 04 · AI Business Issue
 
-<sub>06 · PROJECTS</sub>
+<img src="https://img.shields.io/badge/-%E2%97%8F%20Live-c4b0f0?style=flat-square&labelColor=0a0a0c" alt="● Live">
 
-## Current Projects
+For founders and product teams: each issue starts from a real business case and distils one AI product decision that can actually be tested — the question, the options, and what evidence would settle it. Published as the bilingual podcast *Yidan's Business Notes*, where every episode turns a real business decision into a 12–18 minute narrated story with a reusable framework, on Spotify, YouTube, and Xiaoyuzhou.
 
-### Smart Layout Agent
+<sub>Business cases · Testable decisions · Podcast · Bilingual</sub>
 
-An AI-powered layout engine that transforms structured content into beautifully styled interfaces.
+[Interactive handbook ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/business/)
 
-Workflow:
+<br>
 
-```
-Markdown
-   ↓
-Layout Engine
-   ↓
-Styled HTML (inline CSS)
-   ↓
-Ready for publishing
-```
+### 05 · Studio
 
-Designed for:
+<img src="https://img.shields.io/badge/-Private%20Project-b7bac2?style=flat-square&labelColor=0a0a0c" alt="Private Project">
 
-- writers  
-- creators  
-- AI content workflows  
-- social publishing platforms  
+*Personal AI Learning & Content Workbench*
+
+A personal AI learning & content-production workbench: business reading, commute audio and study notes organised in one place, feeding finished output — the shortest path from one article to one published podcast episode or article. It connects scheduled business research, knowledge management and bilingual content production. Mobile demo, access and shareable outputs are still being verified.
+
+<sub>React · TypeScript · Cloudflare Workers · D1 / SQLite · R2 · MCP</sub>
+
+[Public demo — fictional material ↗](https://xylab-project-demos.loopyjjj.chatgpt.site/learning/)
+
+<br>
+
+### 06 · Annual Review Studio
+
+<img src="https://img.shields.io/badge/-%E2%97%8F%20Live%20%C2%B7%20Personal%20System-c4b0f0?style=flat-square&labelColor=0a0a0c" alt="● Live · Personal System">
+
+*MY LIFE, MY DEFINITION*
+
+A personal year-in-review studio: a structured workbench for looking back over a year of your own life and writing the review on your own terms. Its privacy design is deliberate — the public GitHub repository holds only the blank version and the code, with no personal review content in it. Your own content stays on your own devices and is loaded locally via import when you sit down to work.
+
+<sub>Year in review · Personal system · Local-first · Privacy by design</sub>
+
+[Public code on GitHub ↗](https://github.com/sunny-xia-ada/claude)
+
+<br>
+
+### 07 · Dance Plaza
+
+<img src="https://img.shields.io/badge/-%E2%97%8F%20Live%20Web%20App-c4b0f0?style=flat-square&labelColor=0a0a0c" alt="● Live Web App">
+
+A social dance app pairing a practice player with a community plaza: dancers save dances, join troupes, and form one-song teams by song, city and goal. Product concept, spec and validation plan by Yidan.
+
+<sub>Social product · Practice player · Community</sub>
+
+[Open web app ↗](https://kpop-mirror-dance-plaza.lovable.app)
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-### Travel Agent
+<sub>04 · FOUNDER</sub>
 
-A personal AI assistant designed for discovering destinations,  
-planning trips, and building travel itineraries.
+## Yidan Xia
 
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
+**Founder, XYLab**
 
-### Video Agent
+Founder Yidan Xia leads product design and development from Seattle. Her background is in customer strategy and data science in e-commerce — customer modeling, causal analysis, experimentation and marketing effectiveness — and through XYLab she builds applied AI systems for customer marketing, content, and everyday life.
 
-Tools for generating and editing short-form creative video content.
-
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
-
-### Resale Agent
-
-An intelligent assistant for resale decisions.
-
-Helps track product value, analyze market demand,  
-and optimize resale opportunities.
+| | |
+|---|---|
+| **Name** | Yidan Xia |
+| **Role** | Founder — XYLab |
+| **Based** | Seattle, WA |
+| **Expertise** | Customer Marketing & AI |
+| **Practice** | Independent AI Developer |
 
 <p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
-
-<sub>07 · VISION</sub>
-
-## Vision
-
-Software evolution may look like this:
-
-```
-Web → Apps → Agents → Personal AI Spaces
-```
-
-XYLab explores what those spaces might feel like.
-
-Where tools are:
-
-• intelligent  
-• expressive  
-• beautiful  
-
-<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
-
-<sub>08 · AUTHOR</sub>
-
-## Author
 
 <div align="center">
-
-**Yidan Xia**
-
-Builder · Dancer · AI explorer· Writer· AI explorer· Aesthetic Blogger
-
-Technology should be powerful —  
-but also **warm and beautiful**
 
 <img src="./assets/xylab-mark.png" width="64" alt="XYLab mark">
+
+**XYLab** · Founder — Yidan Xia · Seattle, WA
+
+[XYLab website](https://sunny-xia-ada.github.io/personal-website/xylab/) &nbsp;·&nbsp; [LinkedIn — Yidan Xia](https://www.linkedin.com/in/yidanxia) &nbsp;·&nbsp; [Personal site — Yidan Xia](https://sunny-xia-ada.github.io/personal-website/)
+
+<sub>© XYLab — Independent AI lab by Yidan Xia.<br>Applied AI · Customer Marketing · Causal Inference · Content Systems</sub>
 
 </div>

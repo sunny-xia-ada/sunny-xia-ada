@@ -6,10 +6,12 @@
 
 <img src="./assets/xylab-mark.png" width="96" alt="XYLab mark">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/xylab-wordmark-dark.svg">
-  <img src="./assets/xylab-wordmark-light.svg" width="220" alt="XYLab">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/xylab-wordmark-dark.svg">
+    <img src="./assets/xylab-wordmark-light.svg" width="220" alt="XYLab">
+  </picture>
+</p>
 
 ### Consumer AI & Retail Decision Tools
 

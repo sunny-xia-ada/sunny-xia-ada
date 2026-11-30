@@ -8,17 +8,17 @@
 <text x="570.0" y="48" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2.6" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">FOCUS</text><text x="570.0" y="98" text-anchor="middle" font-size="38" font-weight="500" letter-spacing="-1" fill="url(#chrome)" font-family="Poppins, 'Helvetica Neue', Arial, sans-serif">Focus Areas</text>
 <rect x="40" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
 <text x="62" y="176" font-size="13" font-weight="800" letter-spacing="2.4" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">01</text>
-<text x="62" y="220" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Applied AI &amp;</text>
-<text x="62" y="246" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Agent Systems</text><rect x="254" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
+<text x="60" y="220" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Applied AI &amp;</text>
+<text x="60" y="246" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Agent Systems</text><rect x="254" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
 <text x="276" y="176" font-size="13" font-weight="800" letter-spacing="2.4" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">02</text>
-<text x="276" y="220" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Customer Marketing</text>
-<text x="276" y="246" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">&amp; Measurement</text><rect x="468" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
+<text x="274" y="220" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Customer Marketing</text>
+<text x="274" y="246" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">&amp; Measurement</text><rect x="468" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
 <text x="490" y="176" font-size="13" font-weight="800" letter-spacing="2.4" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">03</text>
-<text x="490" y="220" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Causal Inference &amp;</text>
-<text x="490" y="246" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Experimentation</text><rect x="682" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
+<text x="488" y="220" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Causal Inference &amp;</text>
+<text x="488" y="246" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Experimentation</text><rect x="682" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
 <text x="704" y="176" font-size="13" font-weight="800" letter-spacing="2.4" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">04</text>
-<text x="704" y="220" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">AI Content</text>
-<text x="704" y="246" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Production</text><rect x="896" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
+<text x="702" y="220" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">AI Content</text>
+<text x="702" y="246" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Production</text><rect x="896" y="140" width="196" height="132" rx="18" fill="#0c0c0f" stroke="#ffffff" stroke-opacity="0.16"/>
 <text x="918" y="176" font-size="13" font-weight="800" letter-spacing="2.4" fill="#c4b0f0" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">05</text>
-<text x="918" y="220" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Multi-Agent</text>
-<text x="918" y="246" font-size="17" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Workflows</text></g><rect x="0.5" y="0.5" width="1139" height="309" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.09"/></svg>
+<text x="916" y="220" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Multi-Agent</text>
+<text x="916" y="246" font-size="16" font-weight="700" fill="#ffffff" font-family="Manrope, system-ui, 'Segoe UI', Arial, sans-serif">Workflows</text></g><rect x="0.5" y="0.5" width="1139" height="309" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.09"/></svg>

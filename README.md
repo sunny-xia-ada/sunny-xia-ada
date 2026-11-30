@@ -1,24 +1,26 @@
 <p align="center">
-  <img src="./assets/xylab-landing-banner.svg" width="100%">
+  <img src="./assets/xylab-landing-banner.svg" width="100%" alt="XYLab — AI · Emotion · Aesthetic">
 </p>
 
 <div align="center">
 
-# ✨ XYLAB
+<img src="./assets/xylab-mark.png" width="96" alt="XYLab mark">
+
+# XYLab
 
 ### AI · Emotion · Aesthetic
 
 A personal creative AI studio exploring  
 AI tools with **warmth, emotion, and aesthetic beauty**
 
-![AI Creative Lab](https://img.shields.io/badge/AI-Creative%20Lab-black?style=for-the-badge)
-![Generative Interface](https://img.shields.io/badge/Interface-Generative-blue?style=for-the-badge)
-![Emotion Driven Design](https://img.shields.io/badge/Design-Emotion--Driven-pink?style=for-the-badge)
-![Status Experimental](https://img.shields.io/badge/Status-Experimental-green?style=for-the-badge)
+![AI Creative Lab](https://img.shields.io/badge/AI-Creative%20Lab-c4b0f0?style=for-the-badge&labelColor=0a0a0c)
+![Generative Interface](https://img.shields.io/badge/Interface-Generative-b7bac2?style=for-the-badge&labelColor=0a0a0c)
+![Emotion Driven Design](https://img.shields.io/badge/Design-Emotion--Driven-c4b0f0?style=for-the-badge&labelColor=0a0a0c)
+![Status Experimental](https://img.shields.io/badge/Status-Experimental-b7bac2?style=for-the-badge&labelColor=0a0a0c)
 
 </div>
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
 <div align="center">
 
@@ -26,13 +28,15 @@ AI tools with **warmth, emotion, and aesthetic beauty**
 
 </div>
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🌙 Studio Philosophy
+<sub>01 · STUDIO PHILOSOPHY</sub>
+
+## Studio Philosophy
 
 Most AI tools focus on **capability and efficiency**.
 
-XYLAB explores something different.
+XYLab explores something different.
 
 Technology should be powerful —  
 but the tools we interact with every day should also feel:
@@ -41,7 +45,7 @@ but the tools we interact with every day should also feel:
 • expressive  
 • beautiful  
 
-The core idea behind XYLAB:
+The core idea behind XYLab:
 
 ```
 Emotion → AI → Interface
@@ -53,12 +57,14 @@ but also to **how you feel**.
 Less like software.  
 More like a **living digital space**.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🌌 The XYLAB Universe
+<sub>02 · THE UNIVERSE</sub>
+
+## The XYLab Universe
 
 ```
-                         ✨ XYLAB ✨
+                            XYLab   
                    AI · Emotion · Aesthetic
 
 
@@ -71,34 +77,36 @@ More like a **living digital space**.
                │                           │
                ▼                           ▼
 
-       🎨 Interface Space           🤖 Agent Space
+          Interface Space              Agent Space
       Emotion-driven UI             AI Capabilities
 
 
-    💃 Dance Mode                Smart Layout Agent
+    Dance Mode                   Smart Layout Agent
     energetic creation
 
-    🧘 Core Mode                 Travel Agent
+    Core Mode                    Travel Agent
     deep focus
 
-    🎈 Play Mode                 Video Agent
+    Play Mode                    Video Agent
     playful exploration
 ```
 
-XYLAB is not just a collection of tools.
+XYLab is not just a collection of tools.
 
 It is a **creative AI studio** where ideas evolve into  
 small, living systems.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🧠 System Architecture
+<sub>03 · SYSTEM</sub>
+
+## System Architecture
 
 <p align="center">
-  <img src="./assets/xylab-architecture.svg" width="820">
+  <img src="./assets/xylab-architecture.svg" width="820" alt="XYLab System Architecture">
 </p>
 
-The XYLAB system is structured as a layered creative stack:
+The XYLab system is structured as a layered creative stack:
 
 ```
 User
@@ -120,21 +128,23 @@ Traditional software:
 Function → Interface
 ```
 
-XYLAB explores:
+XYLab explores:
 
 ```
 Emotion → AI → Interface
 ```
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🕸 XYLAB Agent Ecosystem
+<sub>04 · ECOSYSTEM</sub>
+
+## XYLab Agent Ecosystem
 
 <p align="center">
-  <img src="./assets/xylab-agent-map.svg" width="900">
+  <img src="./assets/xylab-agent-map.svg" width="900" alt="XYLab Agent Ecosystem">
 </p>
 
-XYLAB is growing into a **personal AI ecosystem**.
+XYLab is growing into a **personal AI ecosystem**.
 
 Each agent plays a role inside a larger creative system.
 
@@ -147,24 +157,28 @@ Each agent plays a role inside a larger creative system.
 
 Together they form a **creative AI studio for thinking, creating, and exploring**.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🎨 Emotion Interface
+<sub>05 · INTERFACE</sub>
+
+## Emotion Interface
 
 Instead of rigid UI modes like **Light Mode** or **Dark Mode**,  
-XYLAB experiments with emotional spaces.
+XYLab experiments with emotional spaces.
 
 | Theme | Energy | Experience |
 |------|------|------|
-| 💃 Dance Mode | Energetic | expressive layouts and bold visuals |
-| 🧘 Core Mode | Focused | minimal structure and clarity |
-| 🎈 Play Mode | Playful | creative exploration |
+| Dance Mode | Energetic | expressive layouts and bold visuals |
+| Core Mode | Focused | minimal structure and clarity |
+| Play Mode | Playful | creative exploration |
 
 Interfaces adapt to your **energy and mood**.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🚀 Current Projects
+<sub>06 · PROJECTS</sub>
+
+## Current Projects
 
 ### Smart Layout Agent
 
@@ -189,20 +203,20 @@ Designed for:
 - AI content workflows  
 - social publishing platforms  
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
 ### Travel Agent
 
 A personal AI assistant designed for discovering destinations,  
 planning trips, and building travel itineraries.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
 ### Video Agent
 
 Tools for generating and editing short-form creative video content.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
 ### Resale Agent
 
@@ -211,9 +225,11 @@ An intelligent assistant for resale decisions.
 Helps track product value, analyze market demand,  
 and optimize resale opportunities.
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 🌠 Vision
+<sub>07 · VISION</sub>
+
+## Vision
 
 Software evolution may look like this:
 
@@ -221,7 +237,7 @@ Software evolution may look like this:
 Web → Apps → Agents → Personal AI Spaces
 ```
 
-XYLAB explores what those spaces might feel like.
+XYLab explores what those spaces might feel like.
 
 Where tools are:
 
@@ -229,9 +245,11 @@ Where tools are:
 • expressive  
 • beautiful  
 
----
+<p align="center"><img src="./assets/xylab-divider.svg" width="100%" alt=""></p>
 
-# 👩‍💻 Author
+<sub>08 · AUTHOR</sub>
+
+## Author
 
 <div align="center">
 
@@ -242,6 +260,6 @@ Builder · Dancer · AI explorer· Writer· AI explorer· Aesthetic Blogger
 Technology should be powerful —  
 but also **warm and beautiful**
 
-✨
+<img src="./assets/xylab-mark.png" width="64" alt="XYLab mark">
 
 </div>
